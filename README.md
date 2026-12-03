@@ -3,7 +3,8 @@
 手話検定の試験対策や日常的な単語習得を目的に開発した、**単語と手話動画がランダムに連続再生されるWebアプリケーション**です。
 
 ## 🎥 デモ動画
-https://github.com/user-attachments/assets/4de4e2bc-b824-4753-b494-369a0bbfda2a
+https://github.com/user-attachments/assets/2449029c-33b4-4b5e-bf48-fa28f752e757
+
 ---
 
 ## 💡 制作の背景・目的
